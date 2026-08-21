@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قصة حب محمد & رضوى | Our Digital Love Story</title>
+    <meta name="description" content="موقع خاص وإهداء مميز من محمد إلى خطيبته رضوى - قصة حب، ذكريات، ولحظات لا تُنسى.">
+    <meta name="theme-color" content="#581825">
+
+    <!-- Google Fonts: Cairo, Alexandria, Tajawal, Amiri, Reem Kufi -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700&family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;500;600;700;800&family=Reem+Kufi:wght@500;600;700&family=Tajawal:wght@400;500;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Ambient Particle Canvas Background -->
+    <canvas id="ambient-canvas"></canvas>
+
+    <!-- Music Player Controls Floating Widget -->
+    <div class="audio-floating-player" id="audio-player-widget">
+        <button id="music-toggle-btn" class="music-btn" aria-label="تشغيل الموسيقى">
+            <span class="music-icon" id="music-icon-el">🎵</span>
+            <span class="music-text" id="music-status-text">تشغيل النغمة</span>
+            <span class="sound-wave" id="sound-wave">
+                <span></span><span></span><span></span><span></span>
+            </span>
+        </button>
+        <audio id="bg-music" loop autoplay preload="auto">
+            <source src="music/Albumaty.Com_tamr_hsni_mlkt_gmal_alkwn_-_ma_alshamy.mp3" type="audio/mpeg">
+            <source src="music/romantic.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <!-- Screen 1: Cinematic Opening Landing Screen -->
+    <section id="opening-screen" class="opening-hero">
+        <div class="opening-content">
+            <div class="opening-badge">إهداء خاص من القلب</div>
+
+            <h1 class="couple-title">
+                <span class="name-groom">محمد</span>
+                <span class="title-divider">×</span>
+                <span class="name-bride">رضوى</span>
+            </h1>
+
+            <div class="animated-gold-line"></div>
+
+            <p class="opening-quote">"من محمد إلى رضوى… إلى أجمل حكاية بدأتُها معكِ."</p>
+
+            <span class="opening-subtitle">Our Story — A Story Written With Love</span>
+
+            <div class="action-wrap">
+                <button id="enter-story-btn" class="btn-primary-gold">
+                    <span>ابدئي الحكاية</span>
+                    <svg class="btn-sparkle" viewBox="0 0 24 24" width="20" height="20">
+                        <path fill="currentColor"
+                            d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div class="scroll-hint-down">
+            <span>اسحبي للأسفل</span>
+            <div class="chevron"></div>
+        </div>
+    </section>
+
+    <!-- Main Navigation Bar -->
+    <nav class="navbar" id="main-navbar">
+        <div class="nav-container">
+            <a href="#opening-screen" class="nav-brand">
+                <span class="brand-symbol">✧</span>
+                <span class="brand-text">محمد & رضوى</span>
+            </a>
+
+            <button class="nav-hamburger" id="nav-hamburger" aria-label="القائمة">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="#opening-screen" class="nav-link active">البداية</a></li>
+                <li class="nav-item"><a href="#introduction" class="nav-link">حكايتنا</a></li>
+                <li class="nav-item"><a href="#timeline" class="nav-link">محطاتنا</a></li>
+                <li class="nav-item"><a href="#memories" class="nav-link">ذكرياتنا</a></li>
+                <li class="nav-item"><a href="#why-radwa" class="nav-link">ليه رضوى؟</a></li>
+                <li class="nav-item"><a href="#love-letter" class="nav-link">رسالة ليكي</a></li>
+                <li class="nav-item"><a href="#mawlid-ending" class="nav-link">المولد النبوي</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Website Wrapper -->
+    <div id="main-content-wrapper" class="main-wrapper">
+
+        <!-- Section 4: Introduction -->
+        <section id="introduction" class="intro-section section-padding">
+            <div class="container text-center">
+                <div class="section-tag-gold" data-reveal="fade-up">بداية الفضل</div>
+                <h2 class="section-heading" data-reveal="fade-up">حكايتنا بدأت من هنا</h2>
+                <div class="gold-ornament" data-reveal="fade-up">✧ ✦ ✧</div>
+
+                <p class="intro-description lead-text" data-reveal="fade-up">
+                    "يمكن بعض الحكايات تبدأ صدفة… لكن أجمل الحكايات هي اللي بنختار نكملها مع بعض."
+                </p>
+
+                <div class="couple-shimmer-badge" data-reveal="scale">
+                    <span class="shimmer-name">محمد</span>
+                    <span class="shimmer-amp">&</span>
+                    <span class="shimmer-name">رضوى</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Our Story Timeline -->
+        <section id="timeline" class="timeline-section section-padding">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <div class="section-tag-gold" data-reveal="fade-up">محطات العشق</div>
+                    <h2 class="section-heading" data-reveal="fade-up">حكايتنا</h2>
+                    <p class="section-subheading" data-reveal="fade-up">خطوات كتبت أجمل تفاصيل عمرنا</p>
+                </div>
+
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item timeline-right" data-reveal="fade-right">
+                        <div class="timeline-dot"><span class="inner-dot"></span></div>
+                        <div class="timeline-card glass-card">
+                            <span class="timeline-date">بداية التعارف</span>
+                            <h3 class="timeline-title">أول مرة اتقابلنا</h3>
+                            <p class="timeline-text">
+                                اليوم اللي العين لمحت فيه النور، ولحظة ما كناش نعرف إنها بداية كل حاجة حلوة جاية.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item timeline-left" data-reveal="fade-left">
+                        <div class="timeline-dot"><span class="inner-dot"></span></div>
+                        <div class="timeline-card glass-card">
+                            <span class="timeline-date">شرارة الحوار</span>
+                            <h3 class="timeline-title">أول كلام بينا</h3>
+                            <p class="timeline-text">
+                                كلمات بسيطة لكنها غيرت مسار الأيام، اكتشفت فيها إنك أقرب روح لروحي من أول لحظة.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item timeline-right" data-reveal="fade-right">
+                        <div class="timeline-dot"><span class="inner-dot"></span></div>
+                        <div class="timeline-card glass-card">
+                            <span class="timeline-date">لحظة فارقة</span>
+                            <h3 class="timeline-title">أول ذكرى مميزة</h3>
+                            <p class="timeline-text">
+                                لما الأيام أثبتت إن وجودك مش مجرد صدفة، بل هو السر في ضحكة القلب الحقيقية.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 4 -->
+                    <div class="timeline-item timeline-left" data-reveal="fade-left">
+                        <div class="timeline-dot"><span class="inner-dot"></span></div>
+                        <div class="timeline-card glass-card">
+                            <span class="timeline-date">تآلف القلوب</span>
+                            <h3 class="timeline-title">اليوم اللي قربنا أكتر</h3>
+                            <p class="timeline-text">
+                                لما السكوت بينا بقى مفهوم، وكل تفصيلة صغيرة بقت بتجمعنا وتأكد إننا سند لبعض.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 5 (Engagement Date 4-9-2025) -->
+                    <div class="timeline-item timeline-right highlight-item" data-reveal="fade-right">
+                        <div class="timeline-dot gold-dot"><span class="inner-dot"></span></div>
+                        <div class="timeline-card glass-card gold-border">
+                            <span class="timeline-date gold-text">4 سبتمبر 2025</span>
+                            <h3 class="timeline-title">يوم الخطوبة الرسمية</h3>
+                            <p class="timeline-text">
+                                "وبالخير اجتمعنا... وبالخير ابتدينا" — اليوم الذي توج حكايتنا بالخاتم والعهد الأبدي.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 6 -->
+                    <div class="timeline-item timeline-center" data-reveal="fade-up">
+                        <div class="timeline-dot future-dot">✨</div>
+                        <div class="timeline-card glass-card future-card">
+                            <h3 class="timeline-title">والباقي… لسه بيتكتب</h3>
+                            <p class="timeline-text">سنوات طويلة من الحب والمغامرات والبيوت الدافئة المنتظرة.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Memories Gallery -->
+        <section id="memories" class="gallery-section section-padding">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <div class="section-tag-gold" data-reveal="fade-up">ألبوم المحبة</div>
+                    <h2 class="section-heading" data-reveal="fade-up">ذكرياتنا</h2>
+                    <p class="section-subheading" data-reveal="fade-up">لحظات حقيقية توثّق نبض السعادة بيننا</p>
+                </div>
+
+                <div class="gallery-grid" id="gallery-grid">
+
+                    <!-- Card 1 -->
+                    <div class="gallery-card" data-reveal="fade-up" data-src="images/photo1.jpg"
+                        data-caption="ذكرى مش هتتكرر… لأنها كانت معاكي.">
+                        <div class="gallery-img-wrapper">
+                            <img src="images/photo1.jpg" alt="محمد ورضوى - ذكرى مميزة" loading="lazy">
+                            <div class="gallery-overlay">
+                                <div class="gallery-icon">🔍</div>
+                                <p class="gallery-caption">ذكرى مش هتتكرر… لأنها كانت معاكي.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="gallery-card card-tall" data-reveal="fade-up" data-src="images/photo2.jpg"
+                        data-caption="Mohamed ❤️ Radwa — وبالخير اجتمعنا.. 4-9-2025">
+                        <div class="gallery-img-wrapper">
+                            <img src="images/photo2.jpg" alt="محمد ورضوى - يوم الخطوبة والتألق" loading="lazy">
+                            <div class="gallery-overlay">
+                                <div class="gallery-icon">💍</div>
+                                <p class="gallery-caption">Mohamed ❤️ Radwa — وبالخير اجتمعنا.. 4-9-2025</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="gallery-card" data-reveal="fade-up" data-src="images/photo3.jpg"
+                        data-caption="ضحكة من القلب مع أرق وأجمل رضوى.">
+                        <div class="gallery-img-wrapper">
+                            <img src="images/photo3.jpg" alt="محمد ورضوى - ابتسامة السعادة" loading="lazy">
+                            <div class="gallery-overlay">
+                                <div class="gallery-icon">🌸</div>
+                                <p class="gallery-caption">ضحكة من القلب مع أرق وأجمل رضوى.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="gallery-card" data-reveal="fade-up" data-src="images/photo4.jpg"
+                        data-caption="مع كل خطوة بنمشيها سوا، الحياة بتبقى أبهى.">
+                        <div class="gallery-img-wrapper">
+                            <img src="images/photo4.jpg" alt="محمد ورضوى - نظرة حب وأمان" loading="lazy">
+                            <div class="gallery-overlay">
+                                <div class="gallery-icon">✨</div>
+                                <p class="gallery-caption">مع كل خطوة بنمشيها سوا، الحياة بتبقى أبهى.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Fullscreen Lightbox Modal -->
+        <div id="lightbox-modal" class="lightbox-modal">
+            <button class="lightbox-close" id="lightbox-close" aria-label="إغلاق">&times;</button>
+            <button class="lightbox-prev" id="lightbox-prev" aria-label="السابق">&#10095;</button>
+            <button class="lightbox-next" id="lightbox-next" aria-label="التالي">&#10094;</button>
+            <div class="lightbox-content">
+                <img id="lightbox-img" src="" alt="صورة كبيرة">
+                <p id="lightbox-caption" class="lightbox-caption-text"></p>
+            </div>
+        </div>
+
+        <!-- Section 7: Why Radwa Is Special -->
+        <section id="why-radwa" class="special-section section-padding">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <div class="section-tag-gold" data-reveal="fade-up">سر الجمال</div>
+                    <h2 class="section-heading" data-reveal="fade-up">ليه رضوى مختلفة؟</h2>
+                    <p class="section-subheading" data-reveal="fade-up">أسباب تجعل وجودك في حياتي استثنائياً</p>
+                </div>
+
+                <div class="cards-grid">
+
+                    <div class="luxury-reason-card glass-card" data-reveal="fade-up">
+                        <div class="reason-number">01</div>
+                        <div class="reason-icon">🕊️</div>
+                        <p class="reason-text">"عشان وجودك بيخلّي كل حاجة أهدى."</p>
+                    </div>
+
+                    <div class="luxury-reason-card glass-card" data-reveal="fade-up" data-delay="100">
+                        <div class="reason-number">02</div>
+                        <div class="reason-icon">✨</div>
+                        <p class="reason-text">"عشان معاكي الضحكة ليها معنى تاني."</p>
+                    </div>
+
+                    <div class="luxury-reason-card glass-card" data-reveal="fade-up" data-delay="200">
+                        <div class="reason-number">03</div>
+                        <div class="reason-icon">📸</div>
+                        <p class="reason-text">"عشان بتخلي أبسط اللحظات ذكريات."</p>
+                    </div>
+
+                    <div class="luxury-reason-card glass-card" data-reveal="fade-up" data-delay="300">
+                        <div class="reason-number">04</div>
+                        <div class="reason-icon">🌿</div>
+                        <p class="reason-text">"عشان وجودك في حياتي نعمة كبيرة."</p>
+                    </div>
+
+                    <div class="luxury-reason-card glass-card feature-wide" data-reveal="fade-up" data-delay="400">
+                        <div class="reason-number">05</div>
+                        <div class="reason-icon">👑</div>
+                        <p class="reason-text highlight-reason">"وعشان ببساطة… إنتِ رضوى."</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 8 & 10: Special Date Banner & Real-Time Counter -->
+        <section id="special-date" class="date-counter-section section-padding">
+            <div class="container text-center">
+
+                <!-- Date Header -->
+                <div class="date-hero-block" data-reveal="scale">
+                    <div class="section-tag-gold">تاريخ لا يُنسى</div>
+                    <h2 class="section-heading">يوم غيّر حاجات كتير</h2>
+
+                    <div class="date-badge-animated" id="engagement-date-display">
+                        <div class="date-part">
+                            <span class="number">04</span>
+                            <span class="label">سبتمبر</span>
+                        </div>
+                        <div class="date-separator">•</div>
+                        <div class="date-part">
+                            <span class="number">2025</span>
+                            <span class="label">عام الخطوبة</span>
+                        </div>
+                    </div>
+
+                    <p class="date-subquote">"ومن اليوم ده… بدأت حكاية جديدة."</p>
+                </div>
+
+                <div class="gold-divider-line"></div>
+
+                <!-- Live Counter -->
+                <div class="counter-block mt-5" data-reveal="fade-up">
+                    <h3 class="counter-title">من يوم ما بدأت حكايتنا الرسمية</h3>
+
+                    <div class="timer-cards-grid" id="timer-grid">
+                        <div class="timer-card glass-card">
+                            <span class="timer-val" id="days-val">00</span>
+                            <span class="timer-unit">الأيام</span>
+                        </div>
+                        <div class="timer-card glass-card">
+                            <span class="timer-val" id="hours-val">00</span>
+                            <span class="timer-unit">الساعات</span>
+                        </div>
+                        <div class="timer-card glass-card">
+                            <span class="timer-val" id="minutes-val">00</span>
+                            <span class="timer-unit">الدقائق</span>
+                        </div>
+                        <div class="timer-card glass-card">
+                            <span class="timer-val" id="seconds-val">00</span>
+                            <span class="timer-unit">الثواني</span>
+                        </div>
+                    </div>
+
+                    <p class="counter-wish">"وكل ثانية جاية… أتمنى تكون أجمل من اللي قبلها."</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Section 9: Love Letter from Mohamed -->
+        <section id="love-letter" class="letter-section section-padding">
+            <div class="container">
+                <div class="text-center mb-4">
+                    <div class="section-tag-gold" data-reveal="fade-up">بوح الوجدان</div>
+                    <h2 class="section-heading" data-reveal="fade-up">رسالة من محمد لرضوى</h2>
+                </div>
+
+                <div class="parchment-container glass-card" data-reveal="fade-up">
+                    <div class="parchment-border-top"></div>
+                    <div class="stamp-gold">M & R</div>
+
+                    <div class="letter-content" id="letter-text-container">
+                        <h3 class="letter-greeting">رضوى العزيزة،</h3>
+                        <p class="letter-body">
+                            مش عارف إذا كان الكلام يقدر يوصف قد إيه وجودك فرق في حياتي، لكن عارف إن في حاجات كتير بقت
+                            أجمل من يوم ما بقيتي جزء منها...
+                        </p>
+                        <p class="letter-body">
+                            كل التفاصيل الصغيرة وياكي ليها طعم تاني، وكل ضحكة بتطلع منك بتنوّر يومي وتخليني متأكد إن
+                            الرب اختارلي الأفضل. بدعاء قلبي كل يوم، بتمنى نفضل سوا، ونبني بيت مليان دفا وضحكات مابتخلصش.
+                        </p>
+                        <p class="letter-body">
+                            إنتِ مش بس خطيبتي، إنتِ رفيقة دربي وأجمل هدية في عمري كله.
+                        </p>
+                        <div class="letter-signature">
+                            <span>المخلص لكِ دائماً،</span>
+                            <strong class="signature-name">محمد ❤️</strong>
+                        </div>
+                    </div>
+                    <div class="parchment-border-bottom"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 11: Interactive Surprise -->
+        <section id="surprise" class="surprise-section section-padding text-center">
+            <div class="container">
+                <div class="surprise-box-glass glass-card" data-reveal="scale">
+                    <div class="surprise-icon-glow">🎁</div>
+                    <h2 class="surprise-prompt">رضوى… عندي حاجة صغيرة ليكي</h2>
+                    <p class="surprise-hint">اضغطي على الزر المفاجأة بالأسفل</p>
+
+                    <button id="surprise-trigger-btn" class="btn-surprise-gold">
+                        <span>افتحيها</span>
+                        <span class="btn-pulse-ring"></span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Surprise Reveal Modal Overlay -->
+        <div id="surprise-modal" class="surprise-modal-overlay">
+            <div class="surprise-modal-box glass-card">
+                <button class="surprise-close" id="surprise-close-btn">&times;</button>
+                <div class="modal-sparkles">✨ ✧ 💖 ✧ ✨</div>
+                <h3 class="surprise-modal-title">إلى حبيبتي رضوى</h3>
+                <div class="gold-ornament">✦ ✧ ✦</div>
+                <p class="surprise-modal-text">
+                    "لو سألتيني عن أجمل حاجة حصلتلي…<br>
+                    هقولك: إنك بقيتي جزء من حكايتي."
+                </p>
+                <div class="modal-couple-tag">محمد & رضوى</div>
+                <button class="btn-secondary-close" id="surprise-ok-btn">حفظتها في قلبي 🤍</button>
+            </div>
+        </div>
+
+        <!-- Section 12: Our Future -->
+        <section id="future" class="future-section section-padding">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <div class="section-tag-gold" data-reveal="fade-up">الأيام القادمة</div>
+                    <h2 class="section-heading" data-reveal="fade-up">والجاي أجمل</h2>
+                    <p class="section-subheading" data-reveal="fade-up">وعود بسيطة نكتبها بحب لأيامنا القادمة</p>
+                </div>
+
+                <div class="future-cards-grid">
+
+                    <div class="future-card glass-card" data-reveal="fade-up">
+                        <div class="future-icon">🌅</div>
+                        <h3>ذكريات جديدة</h3>
+                        <p>مع كل رحلة وكل مكان جديد هنكتشفه سوا بإذن الله.</p>
+                    </div>
+
+                    <div class="future-card glass-card" data-reveal="fade-up" data-delay="100">
+                        <div class="future-icon">😊</div>
+                        <h3>ضحكات أكتر</h3>
+                        <p>تفرّح قلوبنا وتخفف عننا أي أيام صعبة.</p>
+                    </div>
+
+                    <div class="future-card glass-card" data-reveal="fade-up" data-delay="200">
+                        <div class="future-icon">🏡</div>
+                        <h3>أيام أحلى</h3>
+                        <p>نحقق فيها أحلامنا ونبني بيت السعادة والهدوء.</p>
+                    </div>
+
+                    <div class="future-card glass-card" data-reveal="fade-up" data-delay="300">
+                        <div class="future-icon">📖</div>
+                        <h3>وحكاية لسه طويلة</h3>
+                        <p>صفحاتها مليانة حب وود واحترام متبادل.</p>
+                    </div>
+
+                </div>
+
+                <div class="text-center mt-5" data-reveal="fade-up">
+                    <p class="future-closing-tag">"دي مش نهاية الحكاية… دي لسه البداية."</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 13: Final Romantic Section -->
+        <section id="final-romantic" class="final-romantic-section section-padding text-center">
+            <div class="container">
+                <div class="final-card-dark glass-card-dark" data-reveal="scale">
+                    <h2 class="final-name-call">رضوى…</h2>
+
+                    <p class="final-wish-quote">
+                        "لو كان ليا أمنية واحدة للحكاية دي،<br>
+                        فهي إن كل اللي جاي يكون أجمل من اللي فات."
+                    </p>
+
+                    <div class="final-signature-tag">من محمد ❤️</div>
+
+                    <div class="mt-4">
+                        <button id="restart-story-btn" class="btn-outline-gold">
+                            <span>أعيدي الحكاية من البداية</span>
+                            <span class="btn-arrow-up">↑</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 14: Mawlid Al-Nabawi Ending Section -->
+        <section id="mawlid-ending" class="mawlid-section section-padding text-center">
+            <div class="islamic-pattern-bg"></div>
+            <div class="container position-relative">
+
+                <div class="islamic-crescent-badge" data-reveal="scale">
+                    <svg viewBox="0 0 100 100" class="crescent-svg" width="60" height="60">
+                        <path fill="#D4AF37" d="M50 10A40 40 0 1 0 90 50A30 30 0 1 1 50 10Z" />
+                        <polygon fill="#E6CA65" points="65,30 68,38 77,38 70,43 73,51 65,46 57,51 60,43 53,38 62,38" />
+                    </svg>
+                </div>
+
+                <h2 class="mawlid-title" data-reveal="fade-up">وفي النهاية… كل عام وإنتِ بخير 🤍</h2>
+                <div class="mawlid-subtitle" data-reveal="fade-up">بمناسبة المولد النبوي الشريف</div>
+
+                <div class="mawlid-card glass-card-light" data-reveal="fade-up">
+                    <p class="mawlid-greeting-text">
+                        "كل عام وأنتِ بخير يا رضوى،<br>
+                        أسأل الله أن يجعل أيامك كلها خير وبركة وسعادة،<br>
+                        وأن يكتب لنا ولكِ الخير في كل خطوة جاية."
+                    </p>
+
+                    <div class="mawlid-gold-line"></div>
+
+                    <div class="salawat-text">
+                        اللهم صلِّ وسلم وبارك على نبينا محمد ﷺ
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="site-footer">
+            <div class="container text-center">
+                <p class="footer-copy">صُنِع بحب مخصوص لـ <strong>رضوى</strong> من <strong>محمد</strong> 💍</p>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
